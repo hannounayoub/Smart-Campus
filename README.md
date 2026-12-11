@@ -1,6 +1,6 @@
 # Smart Campus : réseau de télécommunications d'un campus multi-sites
 
-Projet APP Télécoms du cycle ingénieur de l'ISEP Paris (septembre à novembre 2026), réalisé en équipe de 6.
+Projet APP Télécoms du cycle ingénieur de l'ISEP Paris (septembre et octobre 2026, 26 h), réalisé en équipe de 6.
 
 ## Le besoin
 
