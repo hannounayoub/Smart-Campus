@@ -31,6 +31,8 @@ Exemple, la fibre monomode : il faut un SNR de 21,5 dB et un bruit de −92,5 dB
 
 Ces résultats ont servi à l'équipe pour compter les répéteurs nécessaires sur 50 km et choisir le meilleur support.
 
+Le détail des calculs pour les quatre supports est dans [CALCULS.md](CALCULS.md), et le script Python qui les refait est [liaison_inter_sites.py](liaison_inter_sites.py).
+
 ## Compétences mobilisées
 
 Bilan de liaison, capacité de Shannon, rapport signal sur bruit, bruit thermique, RSSI, propagation radio, fibres optiques, réseaux cellulaires 4G, Bluetooth, Wi-Fi, travail en équipe et présentation orale.
