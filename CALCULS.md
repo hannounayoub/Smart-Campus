@@ -54,3 +54,16 @@ python liaison_inter_sites.py
 ```
 
 Le script n'utilise que la bibliothèque standard de Python.
+
+# Bilan de liaison Wi-Fi : le détail des calculs
+
+Calcul fait en binôme, à partir des données du devoir : fréquence de 2,4 GHz, canal de 20 MHz, émission à 25 dBm, utilisateur à 10 m, interférences reçues de −85 dBm.
+
+1. Puissance émise : 25 dBm = 10^(25/10) ≈ 316 mW.
+2. Affaiblissement : A = 20·log10(2400) + 33·log10(10) − 5 = 67,6 + 33 − 5 = 95,6 dB.
+3. Signal reçu : 25 − 95,6 = −70,6 dBm.
+4. Bruit thermique : N = −174 + 10·log10(20·10⁶) ≈ −101 dBm.
+5. SINR = signal / (interférences + bruit), en mW : 8,71·10⁻⁸ / (3,16·10⁻⁹ + 7,94·10⁻¹¹) ≈ 26,9, soit 14,3 dB.
+6. Débit théorique (Shannon) : C = 20·10⁶ · log2(1 + 26,9) ≈ 96 Mbit/s.
+
+Ici, ce sont les interférences qui limitent le débit : elles sont 16 dB au-dessus du bruit thermique. C'est un débit maximal théorique, une vraie liaison Wi-Fi donne moins.
